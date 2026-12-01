@@ -1,0 +1,3 @@
+# Personal puzzle inputs (Advent of Code asks that these not be shared)
+input/day*.txt
+!input/day*-example.txt
